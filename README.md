@@ -11,7 +11,7 @@ Aplicación web para gestión de tareas desarrollada con HTML, CSS y JavaScript 
 - **Persistencia:** Las tareas se guardan en el navegador (LocalStorage).
 
 ## 🧰 Tecnologías
-- HTML5 (Semántico)
+- HTML5 
 - CSS3 (Flexbox, Animaciones, Glassmorphism)
 - JavaScript (Vanilla, Manipulación del DOM, LocalStorage)
 
