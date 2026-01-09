@@ -1,0 +1,192 @@
+/* Reset y Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #6a11cb;
+    --secondary-color: #2575fc;
+    --bg-gradient: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --text-color: #333;
+}
+
+body {
+    background-image: var(--bg-gradient);
+    color: var(--text-color);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+main {
+    width: 90%;
+    max-width: 500px;
+    margin-top: 1rem;
+}
+
+/* Formulario e Input */
+.input-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    background: var(--glass-bg);
+    padding: 1rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    backdrop-filter: blur(4px);
+}
+
+.todo-input {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    background: white;
+    width: 80%;
+    border-radius: 8px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.todo-button {
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.todo-button:hover {
+    background: var(--secondary-color);
+    transform: scale(1.05);
+}
+
+/* Filtros y Contador */
+.status-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding: 0 1rem;
+    color: white;
+    font-weight: 600;
+}
+
+select {
+    appearance: none;
+    outline: none;
+    border: none;
+    padding: 0.6rem;
+    color: var(--primary-color);
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Lista de Tareas */
+.todo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-list {
+    min-width: 100%;
+    list-style: none;
+}
+
+.todo {
+    margin: 0.5rem 0;
+    background: white;
+    font-size: 1rem;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    animation: slideIn 0.3s ease forwards;
+}
+
+.todo li {
+    flex: 1;
+    padding: 0 0.5rem;
+}
+
+/* Botones de acción */
+.trash-btn, .complete-btn {
+    background: #ff6f47;
+    color: white;
+    border: none;
+    padding: 0.6rem;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+.complete-btn {
+    background: #4caf50;
+}
+
+.todo-item {
+    padding: 0rem 0.5rem;
+}
+
+/* Estado Completado */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    background: #e0e0e0;
+}
+
+/* Animaciones */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fall {
+    transform: translateY(8rem) rotateZ(20deg);
+    opacity: 0;
+}
+
+footer {
+    margin-top: auto;
+    padding: 1rem;
+    color: white;
+    font-size: 0.8rem;
+}
+
+.trash-btn i, .complete-btn i {
+    pointer-events: none;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    main { width: 95%; }
+}
